@@ -1,0 +1,4 @@
+ipykernel
+requests
+psycopg2-binary
+pandas
